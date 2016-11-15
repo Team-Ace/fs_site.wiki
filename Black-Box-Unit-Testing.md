@@ -1,12 +1,12 @@
 # Test Cases:
-* Addition of an Item/Marker 
-## boundaries: 
+## * Addition of an Item/Marker 
+###  boundaries: 
 
-* Addition of Feedback
-## boundaries:
+## * Addition of Feedback
+### boundaries:
 
-* Index Function
-## boundaries:
+## * Index Function
+### boundaries:
 
-* Create an Account
-## boundaries:
+## * Create an Account
+### boundaries:
