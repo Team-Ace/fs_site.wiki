@@ -50,15 +50,16 @@ The feedback submission appears to be functional.
 The account creation seems to work just fine.
 
 ## Unit Testing  
-Unit test cases are listed in the boundaries wiki.  
+Unit test cases are listed above.  
 
 ### Add Markers  
-
+Sends properly formatted and malformed requests. Also sends requests with and without data.
 
 ### Index Function
+Only tests GET requests right now.
 
 ### Feedback Submission
+Tests the feedback endpoint.
 
 ### Create Account
-
-### Create Account
+Hard to test-- looking for a way to use fake user data to add and remove users for testing purposes.
