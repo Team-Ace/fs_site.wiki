@@ -50,7 +50,7 @@ The feedback submission appears to be functional.
 The account creation seems to work just fine.
 
 ## Unit Testing  
-Unit test cases are listed above.  
+Unit test cases are listed above. One big challenge encountered during testing setup was figuring out how to add the Events table in the test database.  
 
 ### Add Markers  
 Sends properly formatted and malformed requests. Also sends requests with and without data.
