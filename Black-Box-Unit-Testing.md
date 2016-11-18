@@ -5,7 +5,7 @@
 
 ## * Addition of Feedback
 ### boundaries:  
-### - 
+### - Improper/malformed request
 
 ## * Index Function
 ### boundaries:  
