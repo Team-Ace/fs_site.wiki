@@ -53,13 +53,13 @@ The account creation seems to work just fine.
 Unit test cases are listed above. One big challenge encountered during testing setup was figuring out how to add the Events table in the test database.  
 
 ### Add Markers  
-Sends properly formatted and malformed requests. Also sends requests with and without data.
+Sends properly formatted and malformed requests. Also sends requests with and without data. The database Events table issue created a huge problem with this that was only partially resolved through docker, however it is inconsistent as a test at the moment.
 
 ### Index Function
-Only tests GET requests right now.
+Only tests GET requests right now. This test consistently worked as it's hard to fail just a simple GET request test.
 
 ### Feedback Submission
-Tests the feedback endpoint.
+Tests the feedback endpoint. This failed initially, but only due to an improper test case.
 
 ### Create Account
 Hard to test-- looking for a way to use fake user data to add and remove users for testing purposes.
