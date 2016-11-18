@@ -3,7 +3,8 @@
 ### boundaries:  
 ###  - Adding item to same location
 ###  - Adding item to location at 20 mile range.  
-###  - Adding item to location at 20 mile range.    
+###  - Adding item to location barely beyond 20 mile range.  
+###  - Adding item to location barely within 20 mile range.  
 ###  trivial cases:  
 ###  - Adding item to any location within 20 mile range.  
 
