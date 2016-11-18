@@ -6,7 +6,7 @@
 ###  - Adding item to location barely beyond 20 mile range.  
 ###  - Adding item to location barely within 20 mile range.  
 ###  trivial cases:  
-###  - Adding item to any location within 20 mile range.  
+###  - Adding item to any location within 20 mile range (not near boundaries).  
 
 ## * Addition of Feedback
 ### boundaries:  
