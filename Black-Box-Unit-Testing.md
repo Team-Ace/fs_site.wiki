@@ -62,4 +62,4 @@ Only tests GET requests right now. This test consistently worked as it's hard to
 Tests the feedback endpoint. This failed initially, but only due to an improper test case.
 
 ### Create Account
-Hard to test-- looking for a way to use fake user data to add and remove users for testing purposes.
+Hard to test-- we have a way to use fake user data to add but not remove users for testing purposes. This leads to inconsistent state across test launches, so we need to add a drop tables command in the teardown function.
