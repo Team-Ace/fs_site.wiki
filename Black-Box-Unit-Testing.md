@@ -1,12 +1,19 @@
 # Test Cases:
 ## * Addition of an Item/Marker 
-###  boundaries: 
+###  boundaries:  
+###  - Adding item to same location  
 
 ## * Addition of Feedback
-### boundaries:
+### boundaries:  
+### - 
 
 ## * Index Function
-### boundaries:
-
-## * Create an Account
-### boundaries:
+### boundaries:  
+### - Index function called with no POST data  
+### - Index function called with empty fields  
+### - Index function called with improper fields  
+  
+## * Create an Account  
+### boundaries:  
+### - No name provided  
+### - No password chosen  
